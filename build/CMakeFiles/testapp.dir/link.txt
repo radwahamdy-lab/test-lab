@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/testapp.dir/test_prime.cpp.o -o testapp  /usr/lib/x86_64-linux-gnu/libgtest_main.a /usr/lib/x86_64-linux-gnu/libgtest.a 

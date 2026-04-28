@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.21)
+project(app)
+add_executable(testapp test_prime.cpp)
+find_package(GTest REQUIRED)
+enable_testing()
+target_link_libraries(testapp PRIVATE GTest::gtest_main)
+include(GoogleTest)
+gtest_discover_tests(testapp)

@@ -1,0 +1,5 @@
+if(EXISTS "/home/drrad/gtest-demo/build/testapp[1]_tests.cmake")
+  include("/home/drrad/gtest-demo/build/testapp[1]_tests.cmake")
+else()
+  add_test(testapp_NOT_BUILT testapp_NOT_BUILT)
+endif()
